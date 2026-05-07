@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Academic Performance Analysis
 
 ## 📊 Project Overview
@@ -57,3 +58,6 @@ Analyzed 500 student records to identify factors affecting academic success usin
 - Power BI dashboard creation
 - Data visualization best practices
 - GitHub project documentation
+=======
+# Data_Analytics_Projects
+>>>>>>> 170a8e5ec546534c67f3f3c41fe181442bd5a4be
