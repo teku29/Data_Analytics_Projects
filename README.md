@@ -6,8 +6,8 @@ MSc Mathematics graduate working on data analytics, visualisation and machine le
 **Skills:** SQL · Power BI · Excel · Python · Machine Learning
 
 ## Projects
-- [E-commerce Sales Analysis (SQL, Power BI)]([https://github.com/teku29/Ecommerce-SQL-PowerBI-Analysis])
-- [Student Performance Analysis (MySQL, Power BI)](https://github.com/teku29/Student-Performance-Analysis)
+- [E-commerce Sales Analysis (SQL, Power BI)](https://github.com/teku29/Ecommerce-SQL-powerBI-analysis)
+- [Student Performance Analysis (MySQL, Power BI)](https://github.com/teku29/Student_Performance_Analysis)
 - [Power BI Sales Dashboard](https://github.com/teku29/Power-BI-Sales-Dashboard)
 - [Hotel Booking Analysis](https://github.com/teku29/hotel-booking-analysis)
 - [HR Analytics Case Study (Python, ML)](https://github.com/teku29/HR-ML-Case-Study)
