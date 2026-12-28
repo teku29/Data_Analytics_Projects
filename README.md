@@ -3,7 +3,8 @@ Portfolio of my data analytics projects using SQL, Power BI, Excel, Python and M
 
 # Hi, I'm Tejaswini
 MSc Mathematics graduate working on data analytics, visualisation and machine learning projects.
-**Skills:** SQL · Power BI · Excel · Python · Machine Learning
+
+**Skills:** SQL · Power BI · Excel · Python · Machine Learning.
 
 ## Projects
 - [E-commerce Sales Analysis (SQL, Power BI)](https://github.com/teku29/Ecommerce-SQL-powerBI-analysis)
